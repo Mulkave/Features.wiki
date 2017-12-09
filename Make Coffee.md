@@ -12,3 +12,5 @@ Feature: Serve Coffee
         And teller hands coffee when it's done
 
 ```
+
+![pic.jpg](pic.jpg)
